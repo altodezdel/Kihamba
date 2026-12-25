@@ -7,7 +7,7 @@ if (isset($_GET['readid'])) {
 		$tid=$disc['title'];
 		echo "
         <h1> Information</h1>
-		<p style=' margin-left:30%;margin-right:30%;font-size:30px;background:whitesmoke'>$tid</p>";
+		<p style=' margin-left:30%;margin-right:30%;font-size:30px;background:#ffffff;color:#045041;border:1.5px solid #009879;padding:10px;border-radius:8px;'>$tid</p>";
 	}
 }
  ?>

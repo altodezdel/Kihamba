@@ -1,0 +1,115 @@
+/* Shared listing layout for Announcements, Latest News & Upcoming Events */
+
+body.updates-page {
+    background: var(--surface);
+    padding: 24px 20px 40px;
+}
+
+.page-top {
+    max-width: 900px;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.page-top h1 {
+    margin: 0;
+    font-size: 28px;
+    color: var(--brand-dark);
+    text-align: left;
+    flex: 1;
+    min-width: 220px;
+}
+
+.updates-list {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Unified card for every listing page */
+.news-card,
+.card,
+.event-card {
+    background: var(--surface);
+    border: 1.5px solid var(--brand-dark);
+    border-left: 6px solid var(--brand-accent);
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    padding: 18px 22px;
+    margin-bottom: 16px;
+}
+
+.news-card .content h2,
+.card h2,
+.event-card .info h2 {
+    color: var(--brand-dark);
+    margin: 8px 0;
+    font-size: 20px;
+    text-align: left;
+}
+
+.news-card p,
+.card p,
+.event-card p {
+    color: var(--ink);
+    line-height: 1.6;
+    font-size: 16px;
+    margin: 0 0 10px;
+}
+
+.tag,
+.date,
+.date-box {
+    display: inline-block;
+    background: var(--brand-accent);
+    color: var(--surface);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 5px;
+}
+
+.date {
+    background: var(--surface);
+    color: var(--brand-accent);
+    border: 1px solid var(--brand-accent);
+    padding: 2px 8px;
+}
+
+/* Date badge on Upcoming Events cards */
+.event-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.event-card .date-box {
+    min-width: 72px;
+    text-align: center;
+    padding: 10px 8px;
+    flex-shrink: 0;
+}
+
+.event-card .date-box strong {
+    display: block;
+    font-size: 24px;
+    line-height: 1.1;
+}
+
+.event-card .info {
+    flex: 1;
+}
+
+.event-card .info h2 {
+    margin-top: 0;
+}
+
+@media (max-width: 600px) {
+    .page-top h1 { font-size: 22px; }
+    .event-card { flex-direction: column; align-items: flex-start; }
+}

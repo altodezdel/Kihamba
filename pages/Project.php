@@ -13,15 +13,15 @@ if (isset($_POST['post'])) {
 	$succ=mysqli_query($con, " INSERT INTO gallery VALUES('', '$head', '$file', '$desc')");
 
 	if ($succ> 0) {
-		echo "<p style='color:green; font-size:30px;'> Successifully Uploaded.....</p>";
+		echo "<p style='color:var(--brand-dark); font-size:24px;'> Successifully Uploaded.....</p>";
 		header("refresh:1;url=Project.php");
 	}
 }
  ?>
 
 <body>	
-<div>
-	<link rel="stylesheet" type="text/css" href="../css/project.css">
+<div class="gallery-form">
+	<link rel="stylesheet" type="text/css" href="../css/project.css?v=2">
 	<form action="" method="POST" enctype="multipart/form-data">
 		<h2>Welcome to gallery ,you can view some uploads or post new images</h2>
 		<label class="lab">Heading</label><br>

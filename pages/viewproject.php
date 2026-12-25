@@ -13,7 +13,7 @@ $des=$take['description'];
 $uid=$take['id'];
 $view.="
 <p><strong>Heading:</strong>$head</p>
-<p><img src='../store/$file' style='width:350px; height:300px; border:3px dotted teal; margin-left:10%'></p>
+<p><img src='../store/$file' style='width:350px; height:300px; border:3px dotted var(--brand-accent); border-radius:8px; margin-left:10%'></p>
 <p><strong>Description:</strong>$des</p>
 <p> 
 <a href='../pages/editproject.php?id=$uid'>Edit & Update</a>
@@ -26,9 +26,9 @@ $view.="
  ?>
 
  
- <div>
+ <div class="view-gallery">
   <a href="Project.php">Go Back</a>
-    <link rel="stylesheet" type="text/css" href="../css/viewproject.css">
+    <link rel="stylesheet" type="text/css" href="../css/viewproject.css?v=2">
     <h2>Here are the images I have uploaded, keep a look.</h2>
  	<?php 
  echo $view; 

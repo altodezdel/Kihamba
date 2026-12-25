@@ -5,8 +5,9 @@ if ($_SESSION['role'] !== 'admin') {
     exit();
 }
 ?>
+<link rel="stylesheet" type="text/css" href="../css/theme.css?v=2">
 <h1>Welcome, Admin <?php echo $_SESSION['username']; ?></h1>
-<div style="background:#eee; padding:20px; border-radius:10px;">
+<div style="background:var(--surface); border:1.5px solid var(--brand-dark); padding:20px; border-radius:10px; max-width:600px; margin:20px auto; box-shadow:var(--shadow);">
     <h3>Management Tools</h3>
     <ul>
         <li><a href="add_update.php">Add New Announcement/News/Event</a></li>

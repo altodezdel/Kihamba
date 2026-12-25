@@ -52,17 +52,18 @@ $view .='</tbody><table>';
  ?>
  <div class="container">
    <div>
-     <h2 style="color: #2e7d32; text-align: left; padding-left: 20px;">
+     <h2 style="color: var(--brand-dark); text-align: left; padding-left: 20px;">
         Hi, <?php echo $_SESSION['username']; ?>!
     </h2>
     <?php if(!empty($_SESSION['profile_pic'])): ?>
             <img src="../store/<?php echo $_SESSION['profile_pic']; ?>" 
-                 style="width: 50px; height: 50px; border-radius: 50%; border: 2px solid #009879; ">
+                 style="width: 50px; height: 50px; border-radius: 50%; border: 2px solid var(--brand-accent); ">
         <?php else: ?>
             <img src="../store/profile.png" style="width: 60px; height: 60px; border-radius: 50%;">
         <?php endif; ?>
    </div>
- 	<link rel="stylesheet" type="text/css" href="../css/style2.css">
+ 	<link rel="stylesheet" type="text/css" href="../css/theme.css?v=2">
+ 	<link rel="stylesheet" type="text/css" href="../css/style2.css?v=2">
  	<h1>All Registered Members Information Records </h1>
  	<?php 
 echo $view;

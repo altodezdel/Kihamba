@@ -39,7 +39,8 @@ $view .="
 $view .='</tbody><table>';
  ?>
  <div class="mess">
- 	<link rel="stylesheet" type="text/css" href="../css/style2.css">
+ 	<link rel="stylesheet" type="text/css" href="../css/theme.css?v=2">
+ 	<link rel="stylesheet" type="text/css" href="../css/style2.css?v=2">
  	<h1>All Messages sent from the people</h1>
  	<?php 
 echo $view;

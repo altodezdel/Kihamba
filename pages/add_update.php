@@ -19,9 +19,9 @@ if (isset($_POST['submit'])) {
             VALUES ('$title', '$desc', '$cat', $event_date)";
 
     if (mysqli_query($conn, $sql)) {
-        $message = "<p style='color:green;'>✅ Update added successfully!</p>";
+        $message = "<p style='color:var(--brand-accent);'>✅ Update added successfully!</p>";
     } else {
-        $message = "<p style='color:red;'>❌ Error: " . mysqli_error($conn) . "</p>";
+        $message = "<p style='color:var(--brand-dark);'>❌ Error: " . mysqli_error($conn) . "</p>";
     }
 }
 ?>
@@ -31,12 +31,15 @@ if (isset($_POST['submit'])) {
 <head>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Add New Update</title>
+    <link rel="stylesheet" type="text/css" href="../css/theme.css?v=2">
     <style>
-        body { font-family: sans-serif; padding: 20px; background: #eee; }
-        .form-box { background: white; padding: 20px; border-radius: 10px; max-width: 400px; margin: auto; }
-        input, textarea, select { width: 100%; padding: 10px; margin: 10px 0; border: 1.5px solid #ccc; border-radius: 5px; box-sizing: border-box; }
-        button { width: 100%; padding: 12px; background: #2c3e50; color: white; border: none; border-radius: 5px; font-size: 16px; cursor: pointer; }
-        label { font-weight: bold; font-size: 14px; }
+        body { padding: 20px; }
+        .form-box { background: var(--surface); border: 1.5px solid var(--brand-dark); padding: 20px; border-radius: 10px; max-width: 400px; margin: auto; box-shadow: var(--shadow); }
+        input, textarea, select { width: 100%; padding: 10px; margin: 10px 0; border: 1.5px solid var(--brand-dark); border-radius: 5px; box-sizing: border-box; }
+        input:focus, textarea:focus, select:focus { border-color: var(--brand-accent); }
+        button { width: 100%; padding: 12px; background: var(--brand-dark); color: var(--surface); border: 1.5px solid var(--brand-dark); border-radius: 5px; font-size: 16px; cursor: pointer; }
+        button:hover { background: var(--brand-accent); border-color: var(--brand-accent); }
+        label { font-weight: bold; font-size: 14px; color: var(--brand-dark); }
     </style>
 </head>
 <body>
@@ -64,7 +67,7 @@ if (isset($_POST['submit'])) {
         <button type="submit" name="submit">Post to Website</button>
     </form>
     <br>
-    <a href="updates.php" style="text-decoration:none; color:#3498db;">← View All Updates</a>
+    <a href="updates.php" style="text-decoration:none; color:var(--brand-accent);">← View All Updates</a>
 </div>
 
 </body>

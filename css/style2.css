@@ -1,108 +1,80 @@
-body{
+/* Members & Messages record pages - two-colour theme */
+
+body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: whitesmoke;
+    background-color: var(--surface);
     padding: 10px;
     display: flex;
     justify-content: center;
-    /* min-height: 150vh; */
 }
-.form{
+
+.form {
     position: relative;
     max-width: 100%;
-    /* background-image: url(../tableform/img/SVB_3.png); */
-    background-image: linear-gradient(45deg, rgb(255, 153, 0), rgb(212, 22, 95));
-    padding: 60px;
-    padding-top: 10px;
-    border-radius: 40px;
-    box-shadow: 0 20px 25px rgb(131, 96, 83);
+    background: var(--surface);
+    border: 1.5px solid var(--brand-dark);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
 }
 
-.form-elements{
-    margin: 45px;
+.form-elements {
+    margin: 20px;
     max-width: 100%;
 }
 
-div{
-    gap: 10px;
-    line-height: 30px;
-    margin-top: 20px;
-}
-
-input{
-    border: none;
-    width: 100%;
-    height: 30px;
-    border-radius: 40px;
-}
-
-hr{
-    margin: -5px;
-    background-color: aqua;
-    height: 3px;
-    width: 70%;
-    position: absolute;
-}
-
-button{
-    margin: 5%;
-    border-radius: 40px;
-    bottom: none;
-    padding: 10px;
-    align-items: center;
-    justify-content: center;
-    justify-items: center;
-}
-
-a{
-    padding: 20px;
-    color: #000000;
-    text-decoration: none;
-}
-button :hover{
-    background-color: aqua;
-    padding: 15px;
-    transition: 0.5s ease-in-out;
-    -webkit-transition: 0.5s ease-in-out;
-    -moz-transition: 0.5s ease-in-out;
-    -ms-transition: 0.5s ease-in-out;
-    -o-transition: 0.5s ease-in-out;
-    
-}
-
-.reset{
-    padding-top:0;
-    color: rgb(0, 0, 255);
-}
-.table{
-	background-color: black;
-}
-
-/* General Container */
 .container {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin: 20px auto;
     width: 90%;
     max-width: 1000px;
+    background: var(--surface);
+    border: 1.5px solid var(--brand-dark);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    padding: 20px;
 }
 
 h1 {
-    color: #333;
+    color: var(--brand-dark);
     text-align: center;
     margin-bottom: 20px;
+}
+
+hr {
+    margin: 15px 0;
+    background-color: var(--brand-accent);
+    height: 3px;
+    border: none;
+    width: 70%;
+}
+
+a {
+    color: var(--brand-accent);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--brand-dark);
+}
+
+.reset {
+    color: var(--brand-dark);
+    font-weight: bold;
 }
 
 /* Table Styling */
 .styled-table {
     border-collapse: collapse;
     width: 100%;
-    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 0 12px rgba(4, 80, 65, 0.12);
     border-radius: 8px 8px 0 0;
     overflow: hidden;
 }
 
 .styled-table thead tr {
-    background-color: #045041;
-    color: #ffffff;
+    background-color: var(--brand-dark);
+    color: var(--surface);
     text-align: left;
     font-weight: bold;
 }
@@ -110,47 +82,73 @@ h1 {
 .styled-table th,
 .styled-table td {
     padding: 12px 15px;
+    border: 1px solid var(--brand-accent);
 }
 
 .styled-table tbody tr {
-    border-bottom: 1px solid #dddddd;
-}
-
-.styled-table tbody tr:nth-of-type(even) {
-    background-color: #f3f3f3;
+    border-bottom: 1px solid var(--brand-accent);
+    background-color: var(--surface);
+    color: var(--ink);
 }
 
 .styled-table tbody tr:last-of-type {
-    border-bottom: 2px solid #009879;
+    border-bottom: 2px solid var(--brand-accent);
 }
 
 .styled-table tbody tr:hover {
-    background-color: #f1f1f1;
+    background-color: var(--brand-accent);
+    color: var(--surface);
 }
 
-/* Button Styling */
-.actions a {
+.styled-table tbody tr:hover a {
+    color: var(--surface);
+    text-decoration: underline;
+}
+
+/* Action links inside tables */
+.actions a,
+.styled-table td a {
+    display: inline-block;
     text-decoration: none;
     padding: 5px 10px;
     border-radius: 4px;
     font-size: 13px;
     margin-right: 5px;
-    color: white;
+    background-color: var(--brand-dark);
+    color: var(--surface);
+    border: 1px solid var(--brand-dark);
 }
 
-.btn-edit { background-color: #2196F3; }
-.btn-view { background-color: #4CAF50; }
-.btn-delete { background-color: #f44336; }
+.actions a:hover,
+.styled-table td a:hover {
+    background-color: var(--brand-accent);
+    border-color: var(--brand-accent);
+    color: var(--surface);
+}
 
-.actions a:hover {
-    opacity: 0.8;
+.btn-edit,
+.btn-view,
+.btn-delete {
+    background-color: var(--brand-dark);
+    border-color: var(--brand-dark);
+    color: var(--surface);
+}
+
+.btn-edit:hover,
+.btn-view:hover,
+.btn-delete:hover {
+    background-color: var(--brand-accent);
+    border-color: var(--brand-accent);
 }
 
 .back-link {
     display: inline-block;
     margin-top: 20px;
-    color: #009879;
+    color: var(--brand-accent);
     text-decoration: none;
     font-weight: bold;
 }
 
+.back-link:hover {
+    color: var(--brand-dark);
+}

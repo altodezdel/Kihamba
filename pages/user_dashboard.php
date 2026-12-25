@@ -5,13 +5,14 @@ if (!isset($_SESSION['username'])) {
     exit();
 }
 ?>
+<link rel="stylesheet" type="text/css" href="../css/theme.css?v=2">
 <h1>Hello, <?php echo $_SESSION['username']; ?></h1>
-<p>Here is the latest from the University:</p>
+<p style="text-align:center;">Here is the latest from the University:</p>
 
-<div style="display:flex; gap:10px;">
-    <a href="announcements.php" style="padding:10px; background:red; color:white; text-decoration:none;">Announcements</a>
-    <a href="news.php" style="padding:10px; background:blue; color:white; text-decoration:none;">Latest News</a>
-    <a href="upcoming.php" style="padding:10px; background:green; color:white; text-decoration:none;">Upcoming Events</a>
+<div style="display:flex; justify-content:center; gap:10px; flex-wrap:wrap;">
+    <a href="announcements.php" class="brand-btn">Announcements</a>
+    <a href="news.php" class="brand-btn accent">Latest News</a>
+    <a href="upcoming.php" class="brand-btn">Upcoming Events</a>
 </div>
 
 <br><br>

@@ -25,16 +25,16 @@ if (isset($_POST['submit'])) {
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>Message</title>
-	<link rel="stylesheet" type="text/css" href="../css/message.css">	
+	<link rel="stylesheet" type="text/css" href="../css/message.css?v=2">	
 </head>
 <body>
-<div>
+<div class="message-card">
 		<h1>Hi, welocme to the communication page, please tell me your consern please</h1>
 <form action="" method="POST">
 	<label class="lab" >Full Name</label><br>
 	<input type="text" name="full_name" placeholder="Enter yuor full name here" required   autocomplete="off"><br>
 		<label class="lab">Programme</label><br>
- 	<select name="programme" style="width: 350px; height: 45px; font-size: 16px;">
+ 	<select name="programme">
  		<option>....Select Programme....</option>
  		<option>Bachelor of Computer Science</option>
  		<option>Barchelor of Cpmputer Engineering</option>
@@ -52,7 +52,7 @@ if (isset($_POST['submit'])) {
 	<textarea placeholder="Enter your message there please" name="message" rows="4" cols="40" required autocomplete="off"></textarea><br>
 	<button name="submit">Send</button>
     <a href="viewmessages.php">View Messages</a>
-	<p style="font-size: 2px; color: green; "><?php echo @$th; ?></p>
+	<p style="font-size: 16px; color: var(--brand-dark); "><?php echo @$th; ?></p>
 </form>
 <a href="../index.php">Go Back</a>
 </div>

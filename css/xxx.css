@@ -1,94 +1,96 @@
-ul{
+/* Legacy stylesheet - aligned with the two-colour theme */
+@import url('theme.css');
+
+ul {
     list-style: none;
-    background:green ;
+    background: var(--brand-dark);
     text-align: center;
     margin: 0;
     padding: 0;
- 
-    }
-
-    ul li{
-        display: inline-block;
-        color: yellow;
-        font-size: 30px;
-        float: left;
-        width: 410px;
-        height: 40px;
-        background: green;
-        color: white;
-        border: 2px solid yellow;
-        font-family: Arial;
-    
-    }
-
-   ul li a{
-        display:block;
-        text-decoration: none;
-        color:white;
-         text-align: center;
-        padding: 5px;
-    }
-
-
-    ul li ul li{
-   display: none;
-    }
-    ul li:hover ul li{
-        display: block;
-    }
-
-    ul li a:hover{
-        background: white;
-        color:blue;
-    }
-
-
-
-    h2,p{
-        font-family: arial;
-        font-size: 20px;
-    }
-    h1{
-        color: rgba(100, 50, 100, 1.0);
-    }
-    #container{
-        width: 100%;
-        display: flex;
-        flex-wrap: wrap;
-    }
-
-#container>p{
-    background-color: whitesmoke;
-            font-size: 25px;
-            margin: 50px;
-            padding: 40px;
-            width: 150px;
-            height: 100px;
-            color: teal;
-            text-align: center;
 }
-#container  img{
+
+ul li {
+    display: inline-block;
+    color: var(--surface);
+    font-size: 24px;
+    float: left;
+    width: 410px;
+    height: 40px;
+    background: var(--brand-dark);
+    border: 2px solid var(--brand-accent);
+    font-family: Arial;
+}
+
+ul li a {
+    display: block;
+    text-decoration: none;
+    color: var(--surface);
+    text-align: center;
+    padding: 5px;
+}
+
+ul li ul li {
+    display: none;
+}
+
+ul li:hover ul li {
+    display: block;
+}
+
+ul li a:hover {
+    background: var(--brand-accent);
+    color: var(--surface);
+}
+
+h2, p {
+    font-family: Arial;
+    font-size: 20px;
+    color: var(--brand-dark);
+}
+
+h1 {
+    color: var(--brand-dark);
+}
+
+#container {
     width: 100%;
-  height: 50px;
-  }
-#image-i{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#container > p {
+    background-color: var(--surface);
+    border: 1.5px solid var(--brand-dark);
+    font-size: 25px;
+    margin: 50px;
+    padding: 40px;
+    width: 150px;
+    height: 100px;
+    color: var(--brand-accent);
+    text-align: center;
+}
+
+#container img {
+    width: 100%;
+    height: 50px;
+}
+
+#image-i {
     display: flex;
     flex-wrap: wrap;
     width: 100%;
     height: 50%;
 }
-#image-i h2{
+
+#image-i h2 {
     font-size: 35px;
     margin: 5px;
     padding: 5px;
     width: 50%;
-    height: 10;
-    font-style: justify;
 }
-#image-i > img{
+
+#image-i > img {
     width: 300px;
     height: 370px;
-    border: 3px solid yellow;
-
+    border: 3px solid var(--brand-accent);
 }
-

@@ -6,14 +6,14 @@
 <html lang="en">
 <head>
     <title>About</title>
-    <link rel="stylesheet" type="text/css" href="../css/about.css">
+    <link rel="stylesheet" type="text/css" href="../css/about.css?v=3">
 </head>
 <body>
     
     <div class="div">
         <h3>SHORT DESCRIPTION</h3>
         <img src="../images/my1.jpg" style="width:200px">
-        <P class="para">My name is <strong style="color: green;">ALTO DESDERY KIYAMBA</strong>,am a student at Mbeya University of Science and Technology(MUST).
+        <P class="para">My name is <strong style="color: var(--brand-accent);">ALTO DESDERY KIYAMBA</strong>,am a student at Mbeya University of Science and Technology(MUST).
 I take a degre of Computer Science for three years, Computer Science is the programme in department of Computer Science
  and Engineering(CSE), College of Informatin and Comumunication Technology(CoICT).For this semister in my second 
  year of study am proud of Studying Web Development and Hosting facilitated  by Madam Neema Rajabu.
@@ -31,8 +31,8 @@ I take a degre of Computer Science for three years, Computer Science is the prog
    <div class="div">
     <h3>MY EDUCATION BACKGROUND</h3>
     <P><strong>Here bellow is the table to show my education background</strong></P>
-  <table border="1px solid black" style="width: 70%; border-collapse:collapse; padding: 5px;">
-    <tr style="color:brown;">
+  <table style="width: 70%; border-collapse:collapse; padding: 5px;">
+    <tr style="color: var(--surface);">
         <th>S/n</th>
         <th>School Name</th>
         <th>District-Region</th>
@@ -79,35 +79,34 @@ I take a degre of Computer Science for three years, Computer Science is the prog
    </div>
    <div class="div">
     <h3>MY HOBBY</h3>
-    <p class="para">My hobby is to <b>watch and play footbbal, watch movies, listen music, make stories on politics</b>.
+    <p class="para">My hobby is to <b>watch and play football, watch movies, listen to music, and make stories on politics</b>.
         Here am going to show some of my best football teams, best movies and some of the politicians
         I ever talk about with my friends.</p>
-        <p class="p">My Best foootball teams in the world.</p>
+        <p class="p">My Best football teams in the world.</p>
         <div class="image-g">
             <div class="image-i">
-                <img src="../images\download.png">
-                <p class="caption">Young Africans:This is the first team I love
-                in Tanzania</p>
+                <img src="../images/download.png" alt="Young Africans logo">
+                <p class="caption"><strong>Young Africans (Yanga):</strong> My first love in Tanzanian football, founded in Dar es Salaam in 1936.</p>
             </div>
             <div class="image-i">
                  <img src="../images/yanga.jpg">
-                 <p class="caption">This is a memorable day.NBC primier leage champions for three consecative years. </p>
+                 <p class="caption"><strong>Championship Moment:</strong> Memorable day lifting the NBC Premier League trophy after three consecutive titles with Yanga.</p>
             </div>
             <div class="image-i">
                  <img src="../images/yanga1.jpg">
-                 <p class="caption">Celebrations of my favourable team players after we scored a goal.</p>
+                 <p class="caption"><strong>Goal Celebration:</strong> Yanga players celebrating with fans after scoring a dramatic goal in a tightly contested league match.</p>
             </div>
             <div class="image-i">
                  <img src="../images/madlogo.jpg">
-                 <p class="caption">Real Madrid: My best team in Laliga in Spain.</p>
+                 <p class="caption"><strong>Real Madrid:</strong> My favourite La Liga club, famous for fifteen European titles and legendary white-shirted victories.</p>
             </div>
             <div class="image-i">
                  <img src="../images/madrid.jpg">
-                 <p class="caption">Celebrations of my favourable team players after we won a UEFA Champions leage 2023/2024</p>
+                 <p class="caption"><strong>Champions League Glory:</strong> Real Madrid players lifting the UEFA Champions League trophy after winning the 2023/2024 final in London.</p>
             </div>
             <div class="image-i">
                <img src="../images/liva.jpg">
-               <p class="caption">Liverpool: My best team in EPL in England, celebrations after we won the match 5-0</p>  
+               <p class="caption"><strong>Liverpool:</strong> Celebrating a dominant 5-0 Premier League victory at Anfield with relentless pressing and clinical finishing.</p>
             </div>
         </div>
    </div>

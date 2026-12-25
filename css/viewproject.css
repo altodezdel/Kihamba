@@ -1,24 +1,54 @@
-div{
-	margin-left: 30%;
-	margin-right: 30%;
-	font-family: arial;
-	background-color:teal;
-}
-h2{
-	text-align: center;
-	color: brown;
-	background-color: yellow;
+/* View gallery uploads page - two-colour theme */
+
+.view-gallery {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--surface);
+    border: 1.5px solid var(--brand-dark);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
 }
 
-
-strong{
-	font-size: 20px;
-	color: brown;
-	background-color: yellow;
+.view-gallery h2 {
+    text-align: center;
+    color: var(--brand-dark);
+    background-color: var(--surface);
+    border-bottom: 2px solid var(--brand-accent);
+    padding-bottom: 10px;
 }
-a{
-	font-size: 20px;
-	text-decoration: none;
-	padding: 15px;
-	color: white;
+
+.view-gallery strong {
+    font-size: 20px;
+    color: var(--brand-dark);
+    background-color: var(--surface);
+}
+
+.view-gallery img {
+    border: 3px dotted var(--brand-accent);
+    border-radius: 8px;
+    margin-left: 10%;
+}
+
+.view-gallery a {
+    font-size: 18px;
+    text-decoration: none;
+    padding: 8px 14px;
+    margin: 5px;
+    border-radius: 8px;
+    background-color: var(--brand-dark);
+    color: var(--surface);
+    display: inline-block;
+}
+
+.view-gallery a:hover {
+    background-color: var(--brand-accent);
+    color: var(--surface);
+}
+
+.view-gallery hr {
+    border: none;
+    border-top: 1.5px solid var(--brand-accent);
+    color: var(--brand-dark);
 }

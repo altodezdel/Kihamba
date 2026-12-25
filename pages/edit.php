@@ -32,11 +32,12 @@ if (isset($_POST['Edit'])) {
  <!DOCTYPE html>
  <html>
  <head>
- 	<link rel="stylesheet" type="text/css" href="../css/style3.css">
+ 	<link rel="stylesheet" type="text/css" href="../css/theme.css?v=2">
+ 	<link rel="stylesheet" type="text/css" href="../css/style3.css?v=2">
  	<meta charset="utf-8">
  	<meta name="viewport" content="width=device-width, initial-scale=1">
  	<title>Edit</title>
- 	 <link rel="stylesheet" href="style1.css">
+ 	
  </head>
  <body>
  <div class="form-card">
@@ -49,7 +50,7 @@ if (isset($_POST['Edit'])) {
  		<label>Phone No:</label><br>
  		<input type="text" name="phone_no" value="<?php echo $phoneno; ?>"><br>
  		<button name="Edit">Edit</button>
- 		<p style="color: green;font-size: 30px"><?php echo @$umefanikiwa; ?></p>
+ 		<p style="color: var(--brand-dark);font-size: 24px"><?php echo @$umefanikiwa; ?></p>
 		</div>
 		<div class="form-links">
 			<a href="users.php">Go Back</a>

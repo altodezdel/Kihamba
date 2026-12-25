@@ -16,14 +16,15 @@ if(isset($_POST['login'])){
         header("Location: ../index.php");
         exit(); // Stop further script execution
     } else {
-        $msg = "<p style='color:red;'>Incorrect username or password</p>";
+        $msg = "<p style='color:var(--brand-dark);'>Incorrect username or password</p>";
     }
 }
 
 ?>
 
 <div class="form-card">
-    <link rel="stylesheet" type="text/css" href="../css/style3.css">
+    <link rel="stylesheet" type="text/css" href="../css/theme.css?v=2">
+    <link rel="stylesheet" type="text/css" href="../css/style3.css?v=2">
     <form action="" method="POST" autocomplete="off">
         <h2>Login</h2>
         <div class="form-elements">

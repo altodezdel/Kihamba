@@ -1,45 +1,53 @@
-div{
-	background-color: teal;
-	text-align: center;-left: 20%;
-	margin-right: 20%;
-	margin-left: 30%;
-	margin-top: 5%;
-	border-radius: 5%;
-	padding:1%;
-}
-.lab{
-	font-size: 30px;
-	color:black;
-}
-input{
-	width: 400px;
-	height: 50px;
+/* Gallery upload page - two-colour theme */
 
+.gallery-form {
+    background-color: var(--surface);
+    border: 1.5px solid var(--brand-dark);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 30px;
+    text-align: center;
 }
-h2{
-	color: white;
 
+.gallery-form h2 {
+    color: var(--brand-dark);
 }
-textarea{
-	width: 400px;
+
+.lab {
+    font-size: 20px;
+    color: var(--brand-dark);
+    font-weight: bold;
 }
-placeholder{
-	font-size: 30px;
+
+input, textarea {
+    width: 100%;
+    max-width: 420px;
+    margin-bottom: 15px;
 }
-a{
-	color: white;
-	font-size: 20px;
-	text-decoration: none;
+
+button {
+    font-size: 18px;
+    background-color: var(--brand-dark);
+    color: var(--surface);
+    width: 200px;
 }
-button{
-	font-size: 20px;
-	background-color: green;
-	width: 200px;
+
+button:hover {
+    background-color: var(--brand-accent);
+    border-color: var(--brand-accent);
+    color: var(--surface);
 }
-button:hover{
-	background-color: yellow;
-	color: green;
+
+a {
+    color: var(--brand-accent);
+    font-size: 18px;
+    text-decoration: none;
+    display: inline-block;
+    margin: 10px;
 }
-a:hover{
-	color: red;
+
+a:hover {
+    color: var(--brand-dark);
 }

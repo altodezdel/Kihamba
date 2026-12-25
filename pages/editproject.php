@@ -21,7 +21,7 @@ if (isset($_POST['save'])) {
 	$query=mysqli_query($con, "UPDATE gallery SET heading='$head',description='$desc' WHERE id='$getid'");
 
 	if ($query > 0) {
-		echo "<p style='color:green; font-size:30px;'> Successifully Updated.....</p>";
+		echo "<p style='color:var(--brand-dark); font-size:24px;'> Successifully Updated.....</p>";
 		header("refresh:2;url=viewproject.php");
 	}
 
@@ -30,8 +30,8 @@ if (isset($_POST['save'])) {
 	}
 }
  ?>
- <div>
- 	<link rel="stylesheet" type="text/css" href="../css/editproject.css">
+ <div class="edit-form">
+ 	<link rel="stylesheet" type="text/css" href="../css/editproject.css?v=2">
  	<form action=" " method="POST">
  		<h2>Update your informations!</h2>
  		<label class="lab">Heading:</label><br>

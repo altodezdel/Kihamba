@@ -26,7 +26,7 @@ if (isset($_GET['viewid'])) {
 
  ?>
 
- 	<div style="text-align:center;background: whitesmoke;margin-right: 30%;margin-left: 30%; border: 2px solid greenyellow;background-image: url('download.png'); font-size: 30px; ">
+ 	<div style="text-align:center;background: var(--surface);margin-right: 30%;margin-left: 30%; border: 2px solid var(--brand-dark); border-radius: 12px; padding: 20px; font-size: 24px; ">
  	<h2>User Informations</h2>
  	<p><?php echo $display; ?></p>
 

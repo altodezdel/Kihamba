@@ -5,7 +5,7 @@ if (isset($_GET['delid'])) {
 	$futa=$_GET['delid'];
 	$success=mysqli_query($con,"DELETE FROM messages WHERE id='$futa'");
 	if ($success>0) {
-		$futa= "<p style='color:green; font-size: 40px'>Successifull deleted....</p>";
+		$futa= "<p style='color:#045041; font-size: 30px'>Successifull deleted....</p>";
 header("refresh:0.5;url=viewmessages.php");
 
 	}
